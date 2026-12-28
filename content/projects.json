@@ -1,0 +1,48 @@
+[
+  {
+    "id": "j1",
+    "title": {
+      "ka": "პროექტის დასახელება 1",
+      "en": "Project title 1"
+    },
+    "summary": {
+      "ka": "აქ პროექტის მიზანი ორი წინადადებით აღიწერება.",
+      "en": "The aim of the project is described here in two sentences."
+    },
+    "status": "active",
+    "years": "0000–0000",
+    "funder": {
+      "ka": "დამფინანსებელი ორგანიზაცია",
+      "en": "Funding organisation"
+    },
+    "lead": {
+      "ka": "სახელი გვარი",
+      "en": "Name Surname"
+    },
+    "link": "",
+    "visible": true
+  },
+  {
+    "id": "j2",
+    "title": {
+      "ka": "პროექტის დასახელება 2",
+      "en": "Project title 2"
+    },
+    "summary": {
+      "ka": "აქ პროექტის მიზანი ორი წინადადებით აღიწერება.",
+      "en": "The aim of the project is described here in two sentences."
+    },
+    "status": "done",
+    "years": "0000–0000",
+    "funder": {
+      "ka": "დამფინანსებელი ორგანიზაცია",
+      "en": "Funding organisation"
+    },
+    "lead": {
+      "ka": "სახელი გვარი",
+      "en": "Name Surname"
+    },
+    "link": "",
+    "visible": true
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "title": {
+    "ka": "კონტაქტი",
+    "en": "Contact"
+  },
+  "lead": {
+    "ka": "თანამშრომლობის, სტუდენტური თემებისა და გაზომვების შესახებ მოგვწერეთ.",
+    "en": "Write to us about collaboration, student topics and measurements."
+  },
+  "address": {
+    "ka": "თსუ მეორე კორპუსი, ი. ჭავჭავაძის გამზირი 3, თბილისი 0179",
+    "en": "TSU Building II, 3 Chavchavadze Avenue, Tbilisi 0179, Georgia"
+  },
+  "room": {
+    "ka": "ოთახის ნომერი",
+    "en": "Room number"
+  },
+  "email": "lab@example.com",
+  "phone": "+995 000 00 00 00",
+  "hours": {
+    "ka": "ორშაბათიდან პარასკევამდე, 10:00–18:00",
+    "en": "Monday to Friday, 10:00–18:00"
+  },
+  "mapLink": "https://www.openstreetmap.org/search?query=3%20Chavchavadze%20Avenue%20Tbilisi",
+  "body": {
+    "ka": "",
+    "en": ""
+  }
+}

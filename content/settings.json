@@ -1,0 +1,96 @@
+{
+  "name": {
+    "ka": "თენგიზ სანაძის სახელობის კონდენსირებული გარემოს ფიზიკის ლაბორატორია",
+    "en": "Tengiz Sanadze Laboratory of Condensed Matter Physics"
+  },
+  "shortName": {
+    "ka": "სანაძის ლაბორატორია",
+    "en": "Sanadze Laboratory"
+  },
+  "university": {
+    "ka": "ივანე ჯავახიშვილის სახელობის თბილისის სახელმწიფო უნივერსიტეტი",
+    "en": "Ivane Javakhishvili Tbilisi State University"
+  },
+  "logo": "",
+  "siteUrl": "",
+  "mainColor": "#1346c9",
+  "accentColor": "#ff5a7a",
+  "sampleNotice": true,
+  "indexing": false,
+  "nav": [
+    {
+      "id": "n1",
+      "label": {
+        "ka": "ლაბორატორია",
+        "en": "About"
+      },
+      "link": "about/",
+      "visible": true
+    },
+    {
+      "id": "n2",
+      "label": {
+        "ka": "კვლევა",
+        "en": "Research"
+      },
+      "link": "research/",
+      "visible": true
+    },
+    {
+      "id": "n3",
+      "label": {
+        "ka": "გუნდი",
+        "en": "People"
+      },
+      "link": "people/",
+      "visible": true
+    },
+    {
+      "id": "n4",
+      "label": {
+        "ka": "პუბლიკაციები",
+        "en": "Publications"
+      },
+      "link": "publications/",
+      "visible": true
+    },
+    {
+      "id": "n5",
+      "label": {
+        "ka": "აპარატურა",
+        "en": "Equipment"
+      },
+      "link": "equipment/",
+      "visible": true
+    },
+    {
+      "id": "n6",
+      "label": {
+        "ka": "სიახლეები",
+        "en": "News"
+      },
+      "link": "news/",
+      "visible": true
+    },
+    {
+      "id": "n7",
+      "label": {
+        "ka": "კონტაქტი",
+        "en": "Contact"
+      },
+      "link": "contact/",
+      "visible": true
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "label": {
+        "ka": "თბილისის სახელმწიფო უნივერსიტეტი",
+        "en": "Tbilisi State University"
+      },
+      "link": "https://www.tsu.ge",
+      "visible": true
+    }
+  ]
+}

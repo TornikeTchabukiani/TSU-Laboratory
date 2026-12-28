@@ -1,0 +1,80 @@
+[
+  {
+    "id": "u1",
+    "title": "Sample article title 1: replace with a real publication",
+    "authors": "N. Surname 1, N. Surname 2, N. Surname 3",
+    "venue": "Journal name",
+    "year": 2026,
+    "details": "00, 000000",
+    "type": "article",
+    "doi": "",
+    "link": "",
+    "selected": true,
+    "visible": true
+  },
+  {
+    "id": "u2",
+    "title": "Sample article title 2: replace with a real publication",
+    "authors": "N. Surname 1, N. Surname 2, N. Surname 3",
+    "venue": "Journal name",
+    "year": 2026,
+    "details": "00, 000000",
+    "type": "conference",
+    "doi": "",
+    "link": "",
+    "selected": false,
+    "visible": true
+  },
+  {
+    "id": "u3",
+    "title": "Sample article title 3: replace with a real publication",
+    "authors": "N. Surname 1, N. Surname 2, N. Surname 3",
+    "venue": "Journal name",
+    "year": 2025,
+    "details": "00, 000000",
+    "type": "article",
+    "doi": "",
+    "link": "",
+    "selected": true,
+    "visible": true
+  },
+  {
+    "id": "u4",
+    "title": "Sample article title 4: replace with a real publication",
+    "authors": "N. Surname 1, N. Surname 2, N. Surname 3",
+    "venue": "Journal name",
+    "year": 2024,
+    "details": "00, 000000",
+    "type": "article",
+    "doi": "",
+    "link": "",
+    "selected": true,
+    "visible": true
+  },
+  {
+    "id": "u5",
+    "title": "Sample article title 5: replace with a real publication",
+    "authors": "N. Surname 1, N. Surname 2, N. Surname 3",
+    "venue": "Journal name",
+    "year": 2024,
+    "details": "00, 000000",
+    "type": "thesis",
+    "doi": "",
+    "link": "",
+    "selected": false,
+    "visible": true
+  },
+  {
+    "id": "u6",
+    "title": "Sample article title 6: replace with a real publication",
+    "authors": "N. Surname 1, N. Surname 2, N. Surname 3",
+    "venue": "Journal name",
+    "year": 2023,
+    "details": "00, 000000",
+    "type": "chapter",
+    "doi": "",
+    "link": "",
+    "selected": false,
+    "visible": true
+  }
+]

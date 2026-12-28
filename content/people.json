@@ -1,0 +1,170 @@
+[
+  {
+    "id": "p1",
+    "slug": "member-1",
+    "name": {
+      "ka": "სახელი გვარი 1",
+      "en": "Name Surname 1"
+    },
+    "role": {
+      "ka": "ლაბორატორიის ხელმძღვანელი",
+      "en": "Head of laboratory"
+    },
+    "group": "head",
+    "photo": "",
+    "email": "",
+    "phone": "",
+    "orcid": "",
+    "scholar": "",
+    "website": "",
+    "interests": {
+      "ka": "კვლევის ინტერესები",
+      "en": "Research interests"
+    },
+    "bio": {
+      "ka": "აქ თანამშრომლის მოკლე ბიოგრაფია განთავსდება.",
+      "en": "A short biography goes here."
+    },
+    "visible": true
+  },
+  {
+    "id": "p2",
+    "slug": "member-2",
+    "name": {
+      "ka": "სახელი გვარი 2",
+      "en": "Name Surname 2"
+    },
+    "role": {
+      "ka": "მთავარი მეცნიერი თანამშრომელი",
+      "en": "Principal researcher"
+    },
+    "group": "staff",
+    "photo": "",
+    "email": "",
+    "phone": "",
+    "orcid": "",
+    "scholar": "",
+    "website": "",
+    "interests": {
+      "ka": "კვლევის ინტერესები",
+      "en": "Research interests"
+    },
+    "bio": {
+      "ka": "აქ თანამშრომლის მოკლე ბიოგრაფია განთავსდება.",
+      "en": "A short biography goes here."
+    },
+    "visible": true
+  },
+  {
+    "id": "p3",
+    "slug": "member-3",
+    "name": {
+      "ka": "სახელი გვარი 3",
+      "en": "Name Surname 3"
+    },
+    "role": {
+      "ka": "მეცნიერი თანამშრომელი",
+      "en": "Researcher"
+    },
+    "group": "staff",
+    "photo": "",
+    "email": "",
+    "phone": "",
+    "orcid": "",
+    "scholar": "",
+    "website": "",
+    "interests": {
+      "ka": "კვლევის ინტერესები",
+      "en": "Research interests"
+    },
+    "bio": {
+      "ka": "აქ თანამშრომლის მოკლე ბიოგრაფია განთავსდება.",
+      "en": "A short biography goes here."
+    },
+    "visible": true
+  },
+  {
+    "id": "p4",
+    "slug": "member-4",
+    "name": {
+      "ka": "სახელი გვარი 4",
+      "en": "Name Surname 4"
+    },
+    "role": {
+      "ka": "ინჟინერი",
+      "en": "Engineer"
+    },
+    "group": "staff",
+    "photo": "",
+    "email": "",
+    "phone": "",
+    "orcid": "",
+    "scholar": "",
+    "website": "",
+    "interests": {
+      "ka": "კვლევის ინტერესები",
+      "en": "Research interests"
+    },
+    "bio": {
+      "ka": "აქ თანამშრომლის მოკლე ბიოგრაფია განთავსდება.",
+      "en": "A short biography goes here."
+    },
+    "visible": true
+  },
+  {
+    "id": "p5",
+    "slug": "member-5",
+    "name": {
+      "ka": "სახელი გვარი 5",
+      "en": "Name Surname 5"
+    },
+    "role": {
+      "ka": "დოქტორანტი",
+      "en": "PhD student"
+    },
+    "group": "students",
+    "photo": "",
+    "email": "",
+    "phone": "",
+    "orcid": "",
+    "scholar": "",
+    "website": "",
+    "interests": {
+      "ka": "კვლევის ინტერესები",
+      "en": "Research interests"
+    },
+    "bio": {
+      "ka": "აქ თანამშრომლის მოკლე ბიოგრაფია განთავსდება.",
+      "en": "A short biography goes here."
+    },
+    "visible": true
+  },
+  {
+    "id": "p6",
+    "slug": "member-6",
+    "name": {
+      "ka": "სახელი გვარი 6",
+      "en": "Name Surname 6"
+    },
+    "role": {
+      "ka": "მაგისტრანტი",
+      "en": "Master's student"
+    },
+    "group": "students",
+    "photo": "",
+    "email": "",
+    "phone": "",
+    "orcid": "",
+    "scholar": "",
+    "website": "",
+    "interests": {
+      "ka": "კვლევის ინტერესები",
+      "en": "Research interests"
+    },
+    "bio": {
+      "ka": "აქ თანამშრომლის მოკლე ბიოგრაფია განთავსდება.",
+      "en": "A short biography goes here."
+    },
+    "visible": true
+  }
+]

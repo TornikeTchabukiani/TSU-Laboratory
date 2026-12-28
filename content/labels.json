@@ -1,0 +1,222 @@
+{
+  "menu": {
+    "ka": "მენიუ",
+    "en": "Menu"
+  },
+  "skip": {
+    "ka": "შინაარსზე გადასვლა",
+    "en": "Skip to content"
+  },
+  "home": {
+    "ka": "მთავარი",
+    "en": "Home"
+  },
+  "researchTitle": {
+    "ka": "კვლევა",
+    "en": "Research"
+  },
+  "researchIntro": {
+    "ka": "მიმართულებები, რომლებზეც ლაბორატორია მუშაობს, და მიმდინარე პროექტები.",
+    "en": "The areas the laboratory works in, and its current projects."
+  },
+  "projectsTitle": {
+    "ka": "პროექტები",
+    "en": "Projects"
+  },
+  "active": {
+    "ka": "მიმდინარე",
+    "en": "Current"
+  },
+  "done": {
+    "ka": "დასრულებული",
+    "en": "Completed"
+  },
+  "projectLead": {
+    "ka": "ხელმძღვანელი",
+    "en": "Lead"
+  },
+  "funder": {
+    "ka": "დამფინანსებელი",
+    "en": "Funder"
+  },
+  "years": {
+    "ka": "წლები",
+    "en": "Years"
+  },
+  "peopleTitle": {
+    "ka": "გუნდი",
+    "en": "People"
+  },
+  "peopleIntro": {
+    "ka": "ადამიანები, რომლებიც ლაბორატორიაში მუშაობენ და სწავლობენ.",
+    "en": "The people who work and study in the laboratory."
+  },
+  "head": {
+    "ka": "ხელმძღვანელი",
+    "en": "Head"
+  },
+  "staff": {
+    "ka": "თანამშრომლები",
+    "en": "Staff"
+  },
+  "students": {
+    "ka": "სტუდენტები",
+    "en": "Students"
+  },
+  "alumni": {
+    "ka": "ყოფილი წევრები",
+    "en": "Former members"
+  },
+  "interests": {
+    "ka": "კვლევის ინტერესები",
+    "en": "Research interests"
+  },
+  "publicationsTitle": {
+    "ka": "პუბლიკაციები",
+    "en": "Publications"
+  },
+  "publicationsIntro": {
+    "ka": "სტატიები, თავები წიგნებში და დისერტაციები.",
+    "en": "Articles, book chapters and theses."
+  },
+  "search": {
+    "ka": "ძებნა სათაურით ან ავტორით",
+    "en": "Search by title or author"
+  },
+  "allYears": {
+    "ka": "ყველა წელი",
+    "en": "All years"
+  },
+  "allTypes": {
+    "ka": "ყველა ტიპი",
+    "en": "All types"
+  },
+  "article": {
+    "ka": "სტატია",
+    "en": "Article"
+  },
+  "conference": {
+    "ka": "კონფერენცია",
+    "en": "Conference"
+  },
+  "chapter": {
+    "ka": "თავი წიგნში",
+    "en": "Book chapter"
+  },
+  "book": {
+    "ka": "წიგნი",
+    "en": "Book"
+  },
+  "thesis": {
+    "ka": "დისერტაცია",
+    "en": "Thesis"
+  },
+  "preprint": {
+    "ka": "პრეპრინტი",
+    "en": "Preprint"
+  },
+  "noResults": {
+    "ka": "ამ პირობებით პუბლიკაცია ვერ მოიძებნა. სხვა სიტყვა სცადეთ ან ფილტრი მოხსენით.",
+    "en": "No publications match. Try another word or clear the filters."
+  },
+  "copyBib": {
+    "ka": "BibTeX-ის კოპირება",
+    "en": "Copy BibTeX"
+  },
+  "copied": {
+    "ka": "დაკოპირდა",
+    "en": "Copied"
+  },
+  "openLink": {
+    "ka": "სტატიის გახსნა",
+    "en": "Open article"
+  },
+  "newsTitle": {
+    "ka": "სიახლეები",
+    "en": "News"
+  },
+  "newsIntro": {
+    "ka": "სემინარები, ახალი სტატიები და ლაბორატორიის ცხოვრება.",
+    "en": "Seminars, new papers and life in the laboratory."
+  },
+  "equipmentTitle": {
+    "ka": "აპარატურა",
+    "en": "Equipment"
+  },
+  "equipmentIntro": {
+    "ka": "ხელსაწყოები, რომლებითაც ვმუშაობთ.",
+    "en": "The instruments we work with."
+  },
+  "model": {
+    "ka": "მოდელი",
+    "en": "Model"
+  },
+  "all_research": {
+    "ka": "ყველა მიმართულება",
+    "en": "All research areas"
+  },
+  "all_news": {
+    "ka": "ყველა სიახლე",
+    "en": "All news"
+  },
+  "all_publications": {
+    "ka": "ყველა პუბლიკაცია",
+    "en": "All publications"
+  },
+  "all_people": {
+    "ka": "მთელი გუნდი",
+    "en": "The whole team"
+  },
+  "all_equipment": {
+    "ka": "მთელი აპარატურა",
+    "en": "All equipment"
+  },
+  "empty": {
+    "ka": "ინფორმაცია მალე დაემატება.",
+    "en": "Information will be added soon."
+  },
+  "address": {
+    "ka": "მისამართი",
+    "en": "Address"
+  },
+  "room": {
+    "ka": "ოთახი",
+    "en": "Room"
+  },
+  "email": {
+    "ka": "ელფოსტა",
+    "en": "Email"
+  },
+  "phone": {
+    "ka": "ტელეფონი",
+    "en": "Phone"
+  },
+  "hours": {
+    "ka": "სამუშაო საათები",
+    "en": "Opening hours"
+  },
+  "map": {
+    "ka": "რუკაზე ნახვა",
+    "en": "View on map"
+  },
+  "website": {
+    "ka": "ვებგვერდი",
+    "en": "Website"
+  },
+  "sample": {
+    "ka": "ეს საიტის შაბლონია, ტექსტები და სახელები სანიმუშოა.",
+    "en": "This is a template of the site; the texts and names are samples."
+  },
+  "notFound": {
+    "ka": "გვერდი ვერ მოიძებნა",
+    "en": "Page not found"
+  },
+  "notFoundText": {
+    "ka": "შესაძლოა მისამართი შეიცვალა ან გვერდი წაიშალა.",
+    "en": "The address may have changed or the page may have been removed."
+  },
+  "admin": {
+    "ka": "ადმინისტრირება",
+    "en": "Admin"
+  }
+}

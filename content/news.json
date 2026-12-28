@@ -1,0 +1,59 @@
+[
+  {
+    "id": "w1",
+    "slug": "sample-news-1",
+    "date": "2026-12-28",
+    "title": {
+      "ka": "ლაბორატორიის საიტის სატესტო ვერსია მზად არის",
+      "en": "The trial version of the laboratory website is ready"
+    },
+    "summary": {
+      "ka": "სიახლის მოკლე აღწერა, რომელიც სიაში გამოჩნდება.",
+      "en": "A short description that appears in the list."
+    },
+    "image": "",
+    "body": {
+      "ka": "აქ სიახლის სრული ტექსტი განთავსდება. ტექსტში შეგიძლიათ ქვესათაურები, სიები, ბმულები და სურათები ჩასვათ.",
+      "en": "The full text of the news item goes here. You can include subheadings, lists, links and images."
+    },
+    "visible": true
+  },
+  {
+    "id": "w2",
+    "slug": "sample-news-2",
+    "date": "2026-12-15",
+    "title": {
+      "ka": "ახალი სტატიის ნიმუში",
+      "en": "Sample: a new paper"
+    },
+    "summary": {
+      "ka": "სიახლის მოკლე აღწერა, რომელიც სიაში გამოჩნდება.",
+      "en": "A short description that appears in the list."
+    },
+    "image": "",
+    "body": {
+      "ka": "აქ სიახლის სრული ტექსტი განთავსდება. ტექსტში შეგიძლიათ ქვესათაურები, სიები, ბმულები და სურათები ჩასვათ.",
+      "en": "The full text of the news item goes here. You can include subheadings, lists, links and images."
+    },
+    "visible": true
+  },
+  {
+    "id": "w3",
+    "slug": "sample-news-3",
+    "date": "2026-12-01",
+    "title": {
+      "ka": "სემინარის განცხადების ნიმუში",
+      "en": "Sample: a seminar announcement"
+    },
+    "summary": {
+      "ka": "სიახლის მოკლე აღწერა, რომელიც სიაში გამოჩნდება.",
+      "en": "A short description that appears in the list."
+    },
+    "image": "",
+    "body": {
+      "ka": "აქ სიახლის სრული ტექსტი განთავსდება. ტექსტში შეგიძლიათ ქვესათაურები, სიები, ბმულები და სურათები ჩასვათ.",
+      "en": "The full text of the news item goes here. You can include subheadings, lists, links and images."
+    },
+    "visible": true
+  }
+]

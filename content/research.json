@@ -1,0 +1,74 @@
+[
+  {
+    "id": "r1",
+    "slug": "high-temperature-superconductivity",
+    "title": {
+      "ka": "მაღალტემპერატურული ზეგამტარობა",
+      "en": "High-temperature superconductivity"
+    },
+    "summary": {
+      "ka": "სპილენძის ოქსიდებს ვსწავლობთ, რომლებშიც ელექტრული წინაღობა შედარებით მაღალ ტემპერატურაზე ქრება.",
+      "en": "We study copper oxides, in which electrical resistance vanishes at comparatively high temperatures."
+    },
+    "image": "",
+    "body": {
+      "ka": "აქ მიმართულების დაწვრილებითი აღწერა განთავსდება.\n\n## მთავარი კითხვები\n\n- რა პრობლემას ვსწავლობთ\n- რომელ მეთოდებს ვიყენებთ\n- რა შედეგები მივიღეთ",
+      "en": "A detailed description of this research area goes here.\n\n## Key questions\n\n- Which problem we study\n- Which methods we use\n- What results we have obtained"
+    },
+    "visible": true
+  },
+  {
+    "id": "r2",
+    "slug": "electron-paramagnetic-resonance",
+    "title": {
+      "ka": "ელექტრონული პარამაგნიტური რეზონანსი",
+      "en": "Electron paramagnetic resonance"
+    },
+    "summary": {
+      "ka": "გაუწყვილებელი ელექტრონების სპექტრებით ვადგენთ, როგორია იონის უახლოესი გარემო კრისტალში.",
+      "en": "From the spectra of unpaired electrons we determine the immediate surroundings of an ion in a crystal."
+    },
+    "image": "",
+    "body": {
+      "ka": "აქ მიმართულების დაწვრილებითი აღწერა განთავსდება.\n\n## მთავარი კითხვები\n\n- რა პრობლემას ვსწავლობთ\n- რომელ მეთოდებს ვიყენებთ\n- რა შედეგები მივიღეთ",
+      "en": "A detailed description of this research area goes here.\n\n## Key questions\n\n- Which problem we study\n- Which methods we use\n- What results we have obtained"
+    },
+    "visible": true
+  },
+  {
+    "id": "r3",
+    "slug": "magnetic-materials",
+    "title": {
+      "ka": "მაგნიტური მასალები",
+      "en": "Magnetic materials"
+    },
+    "summary": {
+      "ka": "ვიკვლევთ, როგორ განისაზღვრება ნივთიერების მაგნიტური თვისებები მისი შედგენილობითა და სტრუქტურით.",
+      "en": "We investigate how composition and structure determine the magnetic properties of a material."
+    },
+    "image": "",
+    "body": {
+      "ka": "აქ მიმართულების დაწვრილებითი აღწერა განთავსდება.\n\n## მთავარი კითხვები\n\n- რა პრობლემას ვსწავლობთ\n- რომელ მეთოდებს ვიყენებთ\n- რა შედეგები მივიღეთ",
+      "en": "A detailed description of this research area goes here.\n\n## Key questions\n\n- Which problem we study\n- Which methods we use\n- What results we have obtained"
+    },
+    "visible": true
+  },
+  {
+    "id": "r4",
+    "slug": "materials-synthesis",
+    "title": {
+      "ka": "მასალების სინთეზი",
+      "en": "Materials synthesis"
+    },
+    "summary": {
+      "ka": "ნიმუშებს თავად ვამზადებთ, რომ მათი შედგენილობა და ხარისხი ზუსტად ვაკონტროლოთ.",
+      "en": "We prepare our own samples so that we can control their composition and quality precisely."
+    },
+    "image": "",
+    "body": {
+      "ka": "აქ მიმართულების დაწვრილებითი აღწერა განთავსდება.\n\n## მთავარი კითხვები\n\n- რა პრობლემას ვსწავლობთ\n- რომელ მეთოდებს ვიყენებთ\n- რა შედეგები მივიღეთ",
+      "en": "A detailed description of this research area goes here.\n\n## Key questions\n\n- Which problem we study\n- Which methods we use\n- What results we have obtained"
+    },
+    "visible": true
+  }
+]

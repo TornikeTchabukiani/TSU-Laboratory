@@ -1,0 +1,139 @@
+{
+  "title": {
+    "ka": "მატერიას მისი სპინებით ვსწავლობთ",
+    "en": "We study matter through its spins"
+  },
+  "intro": {
+    "ka": "თენგიზ სანაძის სახელობის ლაბორატორიაში მყარი სხეულების მაგნიტურ და ელექტრონულ თვისებებს ვიკვლევთ. აქ ჩვენს კვლევებს, გუნდსა და გამოქვეყნებულ სტატიებს გაეცნობით.",
+    "en": "At the Tengiz Sanadze Laboratory we investigate the magnetic and electronic properties of solids. Here you can get to know our research, our team and our published work."
+  },
+  "button1": {
+    "ka": "კვლევის მიმართულებები",
+    "en": "Research areas"
+  },
+  "button1Link": "research/",
+  "button2": {
+    "ka": "პუბლიკაციები",
+    "en": "Publications"
+  },
+  "button2Link": "publications/",
+  "image": "",
+  "showSim": true,
+  "sims": [
+    {
+      "id": "m1",
+      "kind": "sc",
+      "title": {
+        "ka": "ზეგამტარი გადასვლა",
+        "en": "Superconducting transition"
+      },
+      "label": {
+        "ka": "ტემპერატურა",
+        "en": "Temperature"
+      },
+      "curve": {
+        "ka": "ელექტრული წინაღობა",
+        "en": "Electrical resistance"
+      },
+      "hint": {
+        "ka": "კრიტიკულ ტემპერატურაზე დაბლა ელექტრონები წყვილდება, წინაღობა ქრება და ნიმუში მაგნიტურ ველს გარეთ დევნის.",
+        "en": "Below the critical temperature electrons form pairs, the resistance vanishes and the sample expels the magnetic field."
+      },
+      "visible": true
+    },
+    {
+      "id": "m2",
+      "kind": "epr",
+      "title": {
+        "ka": "ელექტრონული პარამაგნიტური რეზონანსი",
+        "en": "Electron paramagnetic resonance"
+      },
+      "label": {
+        "ka": "მაგნიტური ველი",
+        "en": "Magnetic field"
+      },
+      "curve": {
+        "ka": "ეპრ სიგნალი",
+        "en": "EPR signal"
+      },
+      "hint": {
+        "ka": "ველის გარკვეულ მნიშვნელობაზე ელექტრონების სპინები მიკროტალღას შთანთქავს და ნიმუშში გასული ტალღა სუსტდება.",
+        "en": "At a certain field the electron spins absorb the microwave, and the wave that passes through the sample becomes weaker."
+      },
+      "visible": true
+    },
+    {
+      "id": "m3",
+      "kind": "photo",
+      "title": {
+        "ka": "ფოტოსტიმულირებული რეაქცია",
+        "en": "Photostimulated reaction"
+      },
+      "label": {
+        "ka": "დასხივების დრო",
+        "en": "Irradiation time"
+      },
+      "curve": {
+        "ka": "მიღებული ნაერთი",
+        "en": "Compound formed"
+      },
+      "hint": {
+        "ka": "სინათლის ზემოქმედებით ორი ოქსიდის ატომები ერთმანეთში გადაადგილდება და ახალ კრისტალურ მესერს ქმნის.",
+        "en": "Under light, the atoms of two oxides move into one another and build a new crystal lattice."
+      },
+      "visible": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "kind": "research",
+      "title": {
+        "ka": "რას ვიკვლევთ",
+        "en": "What we study"
+      },
+      "count": 4,
+      "visible": true
+    },
+    {
+      "id": "s2",
+      "kind": "news",
+      "title": {
+        "ka": "სიახლეები",
+        "en": "News"
+      },
+      "count": 3,
+      "visible": true
+    },
+    {
+      "id": "s3",
+      "kind": "publications",
+      "title": {
+        "ka": "რჩეული პუბლიკაციები",
+        "en": "Selected publications"
+      },
+      "count": 4,
+      "visible": true
+    },
+    {
+      "id": "s4",
+      "kind": "people",
+      "title": {
+        "ka": "ლაბორატორიის გუნდი",
+        "en": "The team"
+      },
+      "count": 6,
+      "visible": true
+    },
+    {
+      "id": "s5",
+      "kind": "equipment",
+      "title": {
+        "ka": "აპარატურა",
+        "en": "Equipment"
+      },
+      "count": 3,
+      "visible": false
+    }
+  ]
+}

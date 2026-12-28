@@ -1,0 +1,44 @@
+[
+  {
+    "id": "q1",
+    "name": {
+      "ka": "ეპრ სპექტრომეტრი",
+      "en": "EPR spectrometer"
+    },
+    "model": "",
+    "summary": {
+      "ka": "გაუწყვილებელი ელექტრონების რეზონანსულ შთანთქმას მაგნიტურ ველში ზომავს.",
+      "en": "Measures the resonant absorption of unpaired electrons in a magnetic field."
+    },
+    "image": "",
+    "visible": true
+  },
+  {
+    "id": "q2",
+    "name": {
+      "ka": "კრიოსტატი",
+      "en": "Cryostat"
+    },
+    "model": "",
+    "summary": {
+      "ka": "ნიმუშს დაბალ ტემპერატურამდე აცივებს და ამ ტემპერატურას ინარჩუნებს.",
+      "en": "Cools a sample to low temperature and holds it there."
+    },
+    "image": "",
+    "visible": true
+  },
+  {
+    "id": "q3",
+    "name": {
+      "ka": "მაღალტემპერატურული ღუმელი",
+      "en": "High-temperature furnace"
+    },
+    "model": "",
+    "summary": {
+      "ka": "ნიმუშების სინთეზისა და თერმული დამუშავებისთვის გამოიყენება.",
+      "en": "Used for the synthesis and heat treatment of samples."
+    },
+    "image": "",
+    "visible": true
+  }
+]
