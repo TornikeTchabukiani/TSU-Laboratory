@@ -36,8 +36,8 @@
         "en": "Electrical resistance"
       },
       "hint": {
-        "ka": "როცა ნიმუში კრიტიკულ ტემპერატურაზე დაბლა ცივდება, ელექტრონები წყვილდება, ელექტრული წინაღობა ქრება და მაგნიტური ველი ნიმუშიდან გამოიდევნება.",
-        "en": "Below the critical temperature electrons form pairs, the resistance vanishes and the sample expels the magnetic field."
+        "ka": "კრიტიკულ ტემპერატურაზე დაბლა ელექტრონები კუპერის წყვილებს ქმნის, ელექტრული წინაღობა ნულამდე ეცემა, მაგნიტური ველი კი ნიმუშის მოცულობიდან გამოიდევნება (მეისნერის ეფექტი).",
+        "en": "Below the critical temperature electrons form Cooper pairs, the electrical resistance drops to zero and the magnetic field is expelled from the volume of the sample (the Meissner effect)."
       },
       "visible": true
     },
@@ -66,20 +66,20 @@
       "id": "m3",
       "kind": "photo",
       "title": {
-        "ka": "ფოტოსტიმულირებული რეაქცია",
-        "en": "Photostimulated reaction"
+        "ka": "ფოტოსტიმულირებული მყარსხეულოვანი რეაქცია",
+        "en": "Photostimulated solid-state reaction"
       },
       "label": {
         "ka": "დასხივების დრო",
         "en": "Irradiation time"
       },
       "curve": {
-        "ka": "მიღებული ნაერთი",
-        "en": "Compound formed"
+        "ka": "ახალი ფაზის ზრდა",
+        "en": "Growth of the new phase"
       },
       "hint": {
-        "ka": "სინათლის ზემოქმედებით ორი ოქსიდის ატომები ერთმანეთში გადადის და ახალ კრისტალურ მესერს ქმნის.",
-        "en": "Under light, the atoms of two oxides move into one another and build a new crystal lattice."
+        "ka": "სინათლე ოქსიდებში ქიმიურ ბმებს ასუსტებს და ატომების დიფუზიას აჩქარებს, რის შედეგადაც ახალი ნაერთი ჩვეულებრივ ღუმელთან შედარებით ორი ან სამი რიგით სწრაფად მიიღება.",
+        "en": "Light weakens the chemical bonds in the oxides and speeds up the diffusion of atoms, so the new compound forms two to three orders of magnitude faster than in a conventional furnace."
       },
       "visible": true
     }
