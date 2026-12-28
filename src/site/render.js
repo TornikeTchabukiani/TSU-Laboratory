@@ -128,8 +128,8 @@ export function renderPage(route, ctx) {
     const btn = (b, k, c) => raw(b) ? `<a class="btn ${c}" href="${href(k)}"${ext(k)}>${t(b)}</a>` : '';
     main = `<section class="hero${H.image ? ' photo' : ''}">${H.image ? img(H.image, '', 'bg', true) : ''}
       <div class="wrap hg"><div class="ht"><h1>${t(H.title)}</h1><p>${t(H.intro)}</p><div class="btns">${btn(H.button1, H.button1Link, 'solid')}${btn(H.button2, H.button2Link, 'line')}</div></div>
-      ${sims.length ? `<div class="stage"><div class="tabs">${sims.map((m, i) => `<button type="button" aria-pressed="${!i}" data-kind="${esc(m.kind)}" data-label="${t(m.label)}" data-curve="${t(m.curve)}" data-hint="${t(m.hint)}">${t(m.title)}</button>`).join('')}</div><canvas id="scene" aria-hidden="true"></canvas></div>` : ''}</div>
-      ${sims.length ? `<div class="sim"><canvas id="curve" aria-hidden="true"></canvas><div class="wrap ctl"><label for="field"><span id="flabel">${t(sims[0].label)}</span> <output id="fout" for="field"></output></label><input id="field" type="range" min="0" max="1000" value="0"><p id="fhint">${t(sims[0].hint)}</p></div></div>` : ''}
+      ${sims.length ? `<div class="stage"><div class="tabs">${sims.map((m, i) => `<button type="button" aria-pressed="${!i}" data-kind="${esc(m.kind)}" data-label="${t(m.label)}" data-curve="${t(m.curve)}" data-hint="${i}">${t(m.title).replace(/(ფოტო|პარა)(?=[ა-ჰ]{4})/g, "$1&shy;").replace(/სტიმულირ/g, "სტიმუ&shy;ლირ")}</button>`).join('')}</div><canvas id="scene" aria-hidden="true"></canvas></div>` : ''}</div>
+      ${sims.length ? `<div class="sim"><canvas id="curve" aria-hidden="true"></canvas><div class="wrap ctl"><label for="field"><span id="flabel">${t(sims[0].label)}</span> <output id="fout" for="field"></output></label><input id="field" type="range" min="0" max="1000" value="0"><div class="hints">${sims.map((m, i) => `<p${i ? ' class="off"' : ''}>${t(m.hint)}</p>`).join('')}</div></div></div>` : ''}
       </section>` + vis(H.sections).filter(s => blocks[s.kind]).map(s => `<section class="band b-${esc(s.kind)}"><div class="wrap"><div class="sh"><h2>${t(s.title)}</h2><a href="${href(s.kind + '/')}">${l('all_' + s.kind)}</a></div>${blocks[s.kind](+s.count || 4)}</div></section>`).join('');
   } else if (sec === 'about') {
     const A = data.about; title = raw(A.title); desc = raw(A.lead);
@@ -192,6 +192,8 @@ ${S.sampleNotice ? `<p class="notice">${l('sample')}</p>` : ''}
   const abs = r => esc(base + r), can = base.length > 1 && found;
   const og = path === '' ? data.home.image : (slug && pick(sec === 'p' ? 'pages' : sec)?.image) || data.home.image;
   const vars = `--main:${color(S.mainColor, '#0066b2')};--hot:${color(S.accentColor, '#dcaf6c')}`;
+  // ვერსიის ნიშანი, რომ განახლების შემდეგ ბრაუზერმა ძველი დიზაინი არ გამოიყენოს
+  const ver = ctx.version ? `?v=${ctx.version}` : '';
   const html = `<!DOCTYPE html>
 <html lang="${lang}" style="${vars}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -200,7 +202,7 @@ ${S.indexing && found ? '' : '<meta name="robots" content="noindex">'}
 ${can ? `<link rel="canonical" href="${abs(route)}"><link rel="alternate" hreflang="ka" href="${abs(path)}"><link rel="alternate" hreflang="en" href="${abs('en/' + path)}"><meta property="og:url" content="${abs(route)}">${og ? `<meta property="og:image" content="${/^https?:/.test(og) ? esc(og) : abs(og)}">` : ''}` : ''}
 <meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(String(desc).slice(0, 200))}"><meta property="og:type" content="website"><meta name="theme-color" content="${color(S.mainColor, '#0066b2')}">
 ${S.logo ? `<link rel="icon" href="${T.src(S.logo)}">` : `<link rel="icon" href="${esc(R)}assets/icon.svg" type="image/svg+xml">`}<link rel="preload" href="${esc(R)}assets/fonts/firago-${lang === 'ka' ? 'georgian' : 'latin'}-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${esc(R)}assets/style.css"></head>
-<body>${body}<script type="module" src="${esc(R)}assets/site.js"></script></body></html>`;
+<link rel="stylesheet" href="${esc(R)}assets/style.css${ver}"></head>
+<body>${body}<script type="module" src="${esc(R)}assets/site.js${ver}"></script></body></html>`;
   return { html, body, title: full, lang, vars, found };
 }

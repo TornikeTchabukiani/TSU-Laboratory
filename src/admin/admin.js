@@ -208,7 +208,7 @@ function route() { const s = SECTIONS.find(x => x.key === S.view.sec); if (!s) r
 let shown = '';
 function preview(keep) {
   const f = app.querySelector('.prev iframe'); if (!f || !S.prev.open) return; if (keep !== 'nav') S.prev.route = route();
-  const r = (S.prev.lang === 'en' ? 'en/' : '') + S.prev.route, page = renderPage(r, { data: S.data, root: SITE, media: Object.fromEntries(Object.entries(S.media).map(([p, m]) => [p, m.url])) });
+  const r = (S.prev.lang === 'en' ? 'en/' : '') + S.prev.route, page = renderPage(r, { data: S.data, root: SITE, version: new URL(import.meta.url).searchParams.get('v'), media: Object.fromEntries(Object.entries(S.media).map(([p, m]) => [p, m.url])) });
   let y = 0; try { if (shown === r) y = f.contentWindow.scrollY; } catch {} shown = r;
   f.onload = () => { try { f.contentWindow.scrollTo(0, y); } catch {} }; f.srcdoc = page.html;
 }

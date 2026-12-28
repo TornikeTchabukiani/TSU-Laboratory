@@ -1,5 +1,5 @@
 // content/*.json → dist/ (სრულად სტატიკური საიტი, დამოკიდებულებების გარეშე)
-import { readFile, writeFile, mkdir, rm, cp, access } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, rm, cp, access, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FILES, routes, renderPage, vis } from '../src/site/render.js';
@@ -14,17 +14,20 @@ export async function build() {
   const siteUrl = env.SITE_URL || '';
   const base = (data.settings.siteUrl || siteUrl).replace(/\/*$/, '/');
   await rm(OUT, { recursive: true, force: true }); await mkdir(OUT, { recursive: true });
-  const all = routes(data);
+  const version = (env.GITHUB_SHA || Date.now().toString(36)).slice(0, 10), all = routes(data);
   if (new Set(all).size !== all.length) throw new Error('ორ ჩანაწერს ერთი და იგივე მისამართი აქვს: ' + all.filter((r, i) => all.indexOf(r) !== i).join(', '));
   for (const r of all) {
-    const depth = r.split('/').length - 1, page = renderPage(r, { data, root: '../'.repeat(depth), siteUrl });
+    const depth = r.split('/').length - 1, page = renderPage(r, { data, root: '../'.repeat(depth), siteUrl, version });
     const dir = join(OUT, decodeURIComponent(r)); await mkdir(dir, { recursive: true });
     await writeFile(join(dir, 'index.html'), page.html);
   }
   const pathRoot = base.length > 1 ? new URL(base).pathname : '/';
-  await writeFile(join(OUT, '404.html'), renderPage('404/', { data, root: pathRoot, siteUrl }).html);
+  await writeFile(join(OUT, '404.html'), renderPage('404/', { data, root: pathRoot, siteUrl, version }).html);
   await cp(join(ROOT, 'src/site'), join(OUT, 'assets'), { recursive: true });
   await cp(join(ROOT, 'src/admin'), join(OUT, 'admin'), { recursive: true });
+  // იმპორტებსაც იგივე ვერსია ემატება, თორემ ბრაუზერი ძველ და ახალ ფაილებს ერთმანეთში აურევს
+  for (const d of ['assets', 'admin']) for (const f of await readdir(join(OUT, d))) if (/\.js$/.test(f)) await writeFile(join(OUT, d, f), (await readFile(join(OUT, d, f), 'utf8')).replace(/(from '\.{1,2}\/[\w./-]+\.js)'/g, `$1?v=${version}'`));
+  await writeFile(join(OUT, 'admin/index.html'), (await readFile(join(OUT, 'admin/index.html'), 'utf8')).replace(/(style\.css|admin\.css|admin\.js)"/g, `$1?v=${version}"`));
   await access(join(ROOT, 'media')).then(() => cp(join(ROOT, 'media'), join(OUT, 'media'), { recursive: true })).catch(() => {});
   // ადმინ-პანელის სასინჯი რეჟიმისთვის, დამალული ჩანაწერების გარეშე
   const pub = Object.fromEntries(Object.entries(data).map(([k, v]) => [k, Array.isArray(v) ? vis(v) : v]));
