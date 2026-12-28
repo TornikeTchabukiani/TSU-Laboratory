@@ -3,18 +3,14 @@
     "ka": "თენგიზ სანაძის სახელობის კონდენსირებული გარემოს ფიზიკის ლაბორატორია",
     "en": "Tengiz Sanadze Laboratory of Condensed Matter Physics"
   },
-  "shortName": {
-    "ka": "სანაძის ლაბორატორია",
-    "en": "Sanadze Laboratory"
-  },
   "university": {
     "ka": "ივანე ჯავახიშვილის სახელობის თბილისის სახელმწიფო უნივერსიტეტი",
     "en": "Ivane Javakhishvili Tbilisi State University"
   },
   "logo": "media/tsu-logo.png",
   "siteUrl": "",
-  "mainColor": "#1346c9",
-  "accentColor": "#ff5a7a",
+  "mainColor": "#0066b2",
+  "accentColor": "#dcaf6c",
   "sampleNotice": true,
   "indexing": false,
   "nav": [

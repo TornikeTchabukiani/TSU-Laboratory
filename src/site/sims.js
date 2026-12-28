@@ -68,7 +68,7 @@ export function sim() {
   stop?.(); stop = null;
   const cs = document.getElementById('scene'), cp = document.getElementById('curve'), inp = document.getElementById('field'), out = document.getElementById('fout'), tabs = [...document.querySelectorAll('.tabs button')].filter(b => SCENES[b.dataset.kind]);
   if (!cs || !cp || !tabs.length) return;
-  const hot = getComputedStyle(document.documentElement).getPropertyValue('--hot').trim() || '#ff5a7a', still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const hot = getComputedStyle(document.documentElement).getPropertyValue('--hot').trim() || '#dcaf6c', still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   let S, tab, v, t = 0, act = 0, play = null, raf = 0, last = 0, seen = false, swap = 0, W, H, w, h;
   const size = c => { const r = c.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); c.width = r.width * d; c.height = r.height * d; c.getContext('2d').setTransform(d, 0, 0, d, 0, 0); return [r.width, r.height]; };
   const px = x => { const m = inp.getBoundingClientRect(), o = cp.getBoundingClientRect(); return m.left - o.left + 14 + x * (m.width - 28); };

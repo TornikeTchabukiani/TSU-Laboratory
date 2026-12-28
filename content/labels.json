@@ -16,7 +16,7 @@
     "en": "Research"
   },
   "researchIntro": {
-    "ka": "მიმართულებები, რომლებზეც ლაბორატორია მუშაობს, და მიმდინარე პროექტები.",
+    "ka": "აქ კვლევის მიმართულებებსა და პროექტებს გაეცნობით, რომლებზეც ლაბორატორია მუშაობს.",
     "en": "The areas the laboratory works in, and its current projects."
   },
   "projectsTitle": {
@@ -48,7 +48,7 @@
     "en": "People"
   },
   "peopleIntro": {
-    "ka": "ადამიანები, რომლებიც ლაბორატორიაში მუშაობენ და სწავლობენ.",
+    "ka": "ლაბორატორიაში მეცნიერები, ინჟინრები და სტუდენტები ერთად მუშაობენ.",
     "en": "The people who work and study in the laboratory."
   },
   "head": {
@@ -76,7 +76,7 @@
     "en": "Publications"
   },
   "publicationsIntro": {
-    "ka": "სტატიები, თავები წიგნებში და დისერტაციები.",
+    "ka": "აქ ლაბორატორიის თანამშრომლების სტატიები, წიგნის თავები და დისერტაციებია თავმოყრილი.",
     "en": "Articles, book chapters and theses."
   },
   "search": {
@@ -116,7 +116,7 @@
     "en": "Preprint"
   },
   "noResults": {
-    "ka": "ამ პირობებით პუბლიკაცია ვერ მოიძებნა. სხვა სიტყვა სცადეთ ან ფილტრი მოხსენით.",
+    "ka": "ამ პირობებით პუბლიკაცია ვერ მოიძებნა, ამიტომ სხვა სიტყვა სცადეთ ან ფილტრი მოხსენით.",
     "en": "No publications match. Try another word or clear the filters."
   },
   "copyBib": {
@@ -136,7 +136,7 @@
     "en": "News"
   },
   "newsIntro": {
-    "ka": "სემინარები, ახალი სტატიები და ლაბორატორიის ცხოვრება.",
+    "ka": "აქ სემინარების, ახალი სტატიებისა და ლაბორატორიის ცხოვრების შესახებ გიამბობთ.",
     "en": "Seminars, new papers and life in the laboratory."
   },
   "equipmentTitle": {
@@ -144,7 +144,7 @@
     "en": "Equipment"
   },
   "equipmentIntro": {
-    "ka": "ხელსაწყოები, რომლებითაც ვმუშაობთ.",
+    "ka": "აქ ხელსაწყოებს გაეცნობით, რომლებითაც ექსპერიმენტებს ვატარებთ.",
     "en": "The instruments we work with."
   },
   "model": {
@@ -204,7 +204,7 @@
     "en": "Website"
   },
   "sample": {
-    "ka": "ეს საიტის შაბლონია, ტექსტები და სახელები სანიმუშოა.",
+    "ka": "ეს საიტის შაბლონია, რომელშიც ტექსტები და სახელები სანიმუშოა.",
     "en": "This is a template of the site; the texts and names are samples."
   },
   "notFound": {
@@ -212,7 +212,7 @@
     "en": "Page not found"
   },
   "notFoundText": {
-    "ka": "შესაძლოა მისამართი შეიცვალა ან გვერდი წაიშალა.",
+    "ka": "შესაძლოა, გვერდის მისამართი შეიცვალა ან თავად გვერდი წაიშალა.",
     "en": "The address may have changed or the page may have been removed."
   },
   "admin": {

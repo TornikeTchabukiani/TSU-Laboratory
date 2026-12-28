@@ -4,16 +4,16 @@
     "slug": "sample-news-1",
     "date": "2026-12-28",
     "title": {
-      "ka": "ლაბორატორიის საიტის სატესტო ვერსია მზად არის",
+      "ka": "ლაბორატორიის საიტის საცდელი ვერსია მზად არის",
       "en": "The trial version of the laboratory website is ready"
     },
     "summary": {
-      "ka": "სიახლის მოკლე აღწერა, რომელიც სიაში გამოჩნდება.",
+      "ka": "აქ სიახლის მოკლე აღწერა იწერება, რომელიც სიაში გამოჩნდება.",
       "en": "A short description that appears in the list."
     },
     "image": "",
     "body": {
-      "ka": "აქ სიახლის სრული ტექსტი განთავსდება. ტექსტში შეგიძლიათ ქვესათაურები, სიები, ბმულები და სურათები ჩასვათ.",
+      "ka": "აქ სიახლის სრული ტექსტი განთავსდება, რომელშიც ქვესათაურების, სიების, ბმულებისა და სურათების ჩასმა შეგიძლიათ.",
       "en": "The full text of the news item goes here. You can include subheadings, lists, links and images."
     },
     "visible": true
@@ -27,12 +27,12 @@
       "en": "Sample: a new paper"
     },
     "summary": {
-      "ka": "სიახლის მოკლე აღწერა, რომელიც სიაში გამოჩნდება.",
+      "ka": "აქ სიახლის მოკლე აღწერა იწერება, რომელიც სიაში გამოჩნდება.",
       "en": "A short description that appears in the list."
     },
     "image": "",
     "body": {
-      "ka": "აქ სიახლის სრული ტექსტი განთავსდება. ტექსტში შეგიძლიათ ქვესათაურები, სიები, ბმულები და სურათები ჩასვათ.",
+      "ka": "აქ სიახლის სრული ტექსტი განთავსდება, რომელშიც ქვესათაურების, სიების, ბმულებისა და სურათების ჩასმა შეგიძლიათ.",
       "en": "The full text of the news item goes here. You can include subheadings, lists, links and images."
     },
     "visible": true
@@ -46,12 +46,12 @@
       "en": "Sample: a seminar announcement"
     },
     "summary": {
-      "ka": "სიახლის მოკლე აღწერა, რომელიც სიაში გამოჩნდება.",
+      "ka": "აქ სიახლის მოკლე აღწერა იწერება, რომელიც სიაში გამოჩნდება.",
       "en": "A short description that appears in the list."
     },
     "image": "",
     "body": {
-      "ka": "აქ სიახლის სრული ტექსტი განთავსდება. ტექსტში შეგიძლიათ ქვესათაურები, სიები, ბმულები და სურათები ჩასვათ.",
+      "ka": "აქ სიახლის სრული ტექსტი განთავსდება, რომელშიც ქვესათაურების, სიების, ბმულებისა და სურათების ჩასმა შეგიძლიათ.",
       "en": "The full text of the news item goes here. You can include subheadings, lists, links and images."
     },
     "visible": true

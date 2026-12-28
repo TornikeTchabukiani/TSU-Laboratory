@@ -1,11 +1,11 @@
 {
   "title": {
-    "ka": "მატერიას მისი სპინებით ვსწავლობთ",
-    "en": "We study matter through its spins"
+    "ka": "ზეგამტარებს, მაგნიტურ მასალებსა და რთულ ოქსიდებს ვიკვლევთ",
+    "en": "We study superconductors, magnetic materials and complex oxides"
   },
   "intro": {
-    "ka": "თენგიზ სანაძის სახელობის ლაბორატორიაში მყარი სხეულების მაგნიტურ და ელექტრონულ თვისებებს ვიკვლევთ. აქ ჩვენს კვლევებს, გუნდსა და გამოქვეყნებულ სტატიებს გაეცნობით.",
-    "en": "At the Tengiz Sanadze Laboratory we investigate the magnetic and electronic properties of solids. Here you can get to know our research, our team and our published work."
+    "ka": "თენგიზ სანაძის სახელობის ლაბორატორიაში მყარი სხეულების მაგნიტურ და ელექტრონულ თვისებებს ვიკვლევთ, ნიმუშებს კი თავადვე ვამზადებთ. ამ საიტზე ჩვენს კვლევებს, გუნდსა და გამოქვეყნებულ სტატიებს გაეცნობით.",
+    "en": "At the Tengiz Sanadze Laboratory we investigate the magnetic and electronic properties of solids and prepare the samples ourselves. On this site you can get to know our research, our team and our published work."
   },
   "button1": {
     "ka": "კვლევის მიმართულებები",
@@ -36,7 +36,7 @@
         "en": "Electrical resistance"
       },
       "hint": {
-        "ka": "კრიტიკულ ტემპერატურაზე დაბლა ელექტრონები წყვილდება, წინაღობა ქრება და ნიმუში მაგნიტურ ველს გარეთ დევნის.",
+        "ka": "როცა ნიმუში კრიტიკულ ტემპერატურაზე დაბლა ცივდება, ელექტრონები წყვილდება, ელექტრული წინაღობა ქრება და მაგნიტური ველი ნიმუშიდან გამოიდევნება.",
         "en": "Below the critical temperature electrons form pairs, the resistance vanishes and the sample expels the magnetic field."
       },
       "visible": true
@@ -57,7 +57,7 @@
         "en": "EPR signal"
       },
       "hint": {
-        "ka": "ველის გარკვეულ მნიშვნელობაზე ელექტრონების სპინები მიკროტალღას შთანთქავს და ნიმუშში გასული ტალღა სუსტდება.",
+        "ka": "როცა მაგნიტური ველი რეზონანსულ მნიშვნელობას აღწევს, ელექტრონების სპინები მიკროტალღურ გამოსხივებას შთანთქავს, რის გამოც ნიმუშში გასული ტალღა სუსტდება.",
         "en": "At a certain field the electron spins absorb the microwave, and the wave that passes through the sample becomes weaker."
       },
       "visible": true
@@ -78,7 +78,7 @@
         "en": "Compound formed"
       },
       "hint": {
-        "ka": "სინათლის ზემოქმედებით ორი ოქსიდის ატომები ერთმანეთში გადაადგილდება და ახალ კრისტალურ მესერს ქმნის.",
+        "ka": "სინათლის ზემოქმედებით ორი ოქსიდის ატომები ერთმანეთში გადადის და ახალ კრისტალურ მესერს ქმნის.",
         "en": "Under light, the atoms of two oxides move into one another and build a new crystal lattice."
       },
       "visible": true

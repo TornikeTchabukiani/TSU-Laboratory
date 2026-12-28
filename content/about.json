@@ -4,7 +4,7 @@
     "en": "About the laboratory"
   },
   "lead": {
-    "ka": "ლაბორატორია თბილისის სახელმწიფო უნივერსიტეტის მეორე კორპუსში მდებარეობს და თენგიზ სანაძის სახელს ატარებს.",
+    "ka": "ლაბორატორია, რომელიც თენგიზ სანაძის სახელს ატარებს, თბილისის სახელმწიფო უნივერსიტეტის მეორე კორპუსში მდებარეობს.",
     "en": "The laboratory is located in Building II of Tbilisi State University and bears the name of Tengiz Sanadze."
   },
   "image": "",
@@ -38,7 +38,7 @@
     }
   ],
   "body": {
-    "ka": "## ისტორია\n\nაქ ლაბორატორიის ისტორია განთავსდება: როდის და ვის მიერ შეიქმნა, რომელ ამოცანებზე მუშაობდა და როგორ განვითარდა დღემდე.\n\n## თენგიზ სანაძე\n\nაქ თენგიზ სანაძის ბიოგრაფია და სამეცნიერო მემკვიდრეობა აღიწერება.\n\n## რას ვთავაზობთ სტუდენტებს\n\n- საბაკალავრო და სამაგისტრო ნაშრომების თემებს\n- ექსპერიმენტულ მუშაობას ლაბორატორიის აპარატურაზე\n- მონაწილეობას სამეცნიერო პროექტებში",
+    "ka": "## ისტორია\n\nაქ ლაბორატორიის ისტორია განთავსდება, საიდანაც მკითხველი გაიგებს, ლაბორატორია როდის დაარსდა, რა ამოცანებზე მუშაობდა და დღემდე როგორ განვითარდა.\n\n## თენგიზ სანაძე\n\nაქ თენგიზ სანაძის ბიოგრაფია და სამეცნიერო მემკვიდრეობა აღიწერება.\n\n## სტუდენტებს რას ვთავაზობთ\n\n- საბაკალავრო და სამაგისტრო ნაშრომების თემებს\n- ლაბორატორიის აპარატურაზე ექსპერიმენტულ მუშაობას\n- სამეცნიერო პროექტებში მონაწილეობას",
     "en": "## History\n\nThe history of the laboratory goes here: when and by whom it was founded, which problems it worked on and how it has developed to this day.\n\n## Tengiz Sanadze\n\nThe biography and scientific legacy of Tengiz Sanadze go here.\n\n## What we offer students\n\n- Topics for bachelor's and master's theses\n- Experimental work on the laboratory's equipment\n- Participation in research projects"
   }
 }

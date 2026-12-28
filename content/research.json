@@ -7,7 +7,7 @@
       "en": "High-temperature superconductivity"
     },
     "summary": {
-      "ka": "სპილენძის ოქსიდებს ვსწავლობთ, რომლებშიც ელექტრული წინაღობა შედარებით მაღალ ტემპერატურაზე ქრება.",
+      "ka": "სპილენძის ოქსიდებს, რომლებშიც ელექტრული წინაღობა შედარებით მაღალ ტემპერატურაზე ქრება, ექსპერიმენტულად ვსწავლობთ.",
       "en": "We study copper oxides, in which electrical resistance vanishes at comparatively high temperatures."
     },
     "image": "",
@@ -25,7 +25,7 @@
       "en": "Electron paramagnetic resonance"
     },
     "summary": {
-      "ka": "გაუწყვილებელი ელექტრონების სპექტრებით ვადგენთ, როგორია იონის უახლოესი გარემო კრისტალში.",
+      "ka": "გაუწყვილებელი ელექტრონების სპექტრებს ვიღებთ და მათი საშუალებით კრისტალში იონის უახლოეს გარემოს ვადგენთ.",
       "en": "From the spectra of unpaired electrons we determine the immediate surroundings of an ion in a crystal."
     },
     "image": "",
@@ -43,7 +43,7 @@
       "en": "Magnetic materials"
     },
     "summary": {
-      "ka": "ვიკვლევთ, როგორ განისაზღვრება ნივთიერების მაგნიტური თვისებები მისი შედგენილობითა და სტრუქტურით.",
+      "ka": "ნივთიერების მაგნიტურ თვისებებს ვზომავთ და მათ კავშირს შედგენილობასა და სტრუქტურასთან ვადგენთ.",
       "en": "We investigate how composition and structure determine the magnetic properties of a material."
     },
     "image": "",
@@ -61,7 +61,7 @@
       "en": "Materials synthesis"
     },
     "summary": {
-      "ka": "ნიმუშებს თავად ვამზადებთ, რომ მათი შედგენილობა და ხარისხი ზუსტად ვაკონტროლოთ.",
+      "ka": "ნიმუშებს თავად ვამზადებთ, რის გამოც მათ შედგენილობასა და ხარისხს ზუსტად ვაკონტროლებთ.",
       "en": "We prepare our own samples so that we can control their composition and quality precisely."
     },
     "image": "",

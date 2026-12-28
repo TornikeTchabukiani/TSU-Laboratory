@@ -179,26 +179,26 @@ export function renderPage(route, ctx) {
   const links = vis(S.nav).map(n => { const cur = n.link && !/^https?:/.test(n.link) && path.startsWith(n.link); return `<li><a href="${href(n.link)}"${ext(n.link)}${cur ? ` aria-current="${path === n.link ? 'page' : 'true'}"` : ''}>${t(n.label)}</a></li>`; }).join('');
   const C = data.contact;
   const body = `<a class="skip" href="#main">${l('skip')}</a>
-<header class="top"><div class="wrap"><a class="brand" href="${href('')}"><span class="mark">${logo}</span><span>${t(S.shortName)}</span></a>
+<header class="top"><div class="wrap"><a class="brand" href="${href('')}"><span class="mark">${logo}</span><span class="bn">${t(S.name)}</span></a>
 <nav id="nav" aria-label="${l('menu')}"><ul>${links}</ul></nav>
-<a class="lang" href="${esc(R + altRoute) || './'}" hreflang="${alt}" lang="${alt}">${alt === 'en' ? 'English' : 'ქართული'}</a>
+<a class="lang" href="${esc(R + altRoute) || './'}" hreflang="${alt}" lang="${alt}"><span>${alt === 'en' ? 'English' : 'ქართული'}</span><abbr aria-hidden="true">${alt === 'en' ? 'EN' : 'ქა'}</abbr></a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><i></i><span>${l('menu')}</span></button></div></header>
 ${S.sampleNotice ? `<p class="notice">${l('sample')}</p>` : ''}
 <main id="main" tabindex="-1">${main}</main>
 <footer><div class="wrap"><div class="fname"><strong>${t(S.name)}</strong><p>${t(S.university)}</p></div><address>${t(C.address)}${C.email ? `<br><a href="mailto:${esc(C.email)}">${esc(C.email)}</a>` : ''}${C.phone ? `<br>${esc(C.phone)}` : ''}</address><ul>${vis(S.links).map(x => `<li><a href="${href(x.link)}"${ext(x.link)}>${t(x.label)}</a></li>`).join('')}<li><a href="${esc(R)}admin/" rel="nofollow">${l('admin')}</a></li></ul></div></footer>`;
 
-  const full = title ? `${title} | ${raw(S.shortName)}` : raw(S.name);
+  const full = title ? `${title} | ${raw(S.name)}` : raw(S.name);
   const base = (S.siteUrl || ctx.siteUrl || '').replace(/\/*$/, '/');
   const abs = r => esc(base + r), can = base.length > 1 && found;
   const og = path === '' ? data.home.image : (slug && pick(sec === 'p' ? 'pages' : sec)?.image) || data.home.image;
-  const vars = `--main:${color(S.mainColor, '#1346c9')};--hot:${color(S.accentColor, '#ff5a7a')}`;
+  const vars = `--main:${color(S.mainColor, '#0066b2')};--hot:${color(S.accentColor, '#dcaf6c')}`;
   const html = `<!DOCTYPE html>
 <html lang="${lang}" style="${vars}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(full)}</title><meta name="description" content="${esc(String(desc).slice(0, 200))}">
 ${S.indexing && found ? '' : '<meta name="robots" content="noindex">'}
 ${can ? `<link rel="canonical" href="${abs(route)}"><link rel="alternate" hreflang="ka" href="${abs(path)}"><link rel="alternate" hreflang="en" href="${abs('en/' + path)}"><meta property="og:url" content="${abs(route)}">${og ? `<meta property="og:image" content="${/^https?:/.test(og) ? esc(og) : abs(og)}">` : ''}` : ''}
-<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(String(desc).slice(0, 200))}"><meta property="og:type" content="website"><meta name="theme-color" content="${color(S.mainColor, '#1346c9')}">
+<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(String(desc).slice(0, 200))}"><meta property="og:type" content="website"><meta name="theme-color" content="${color(S.mainColor, '#0066b2')}">
 ${S.logo ? `<link rel="icon" href="${T.src(S.logo)}">` : `<link rel="icon" href="${esc(R)}assets/icon.svg" type="image/svg+xml">`}<link rel="preload" href="${esc(R)}assets/fonts/firago-${lang === 'ka' ? 'georgian' : 'latin'}-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${esc(R)}assets/style.css"></head>
 <body>${body}<script type="module" src="${esc(R)}assets/site.js"></script></body></html>`;
